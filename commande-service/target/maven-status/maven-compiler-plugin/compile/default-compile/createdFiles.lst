@@ -1,0 +1,9 @@
+com\pharmacy\commande\service\OrderService.class
+com\pharmacy\commande\dto\ProductDTO.class
+com\pharmacy\commande\CommandeServiceApplication.class
+com\pharmacy\commande\client\ProductClient.class
+com\pharmacy\commande\entity\Order.class
+com\pharmacy\commande\controller\OrderController.class
+com\pharmacy\commande\entity\Order$OrderStatus.class
+com\pharmacy\commande\entity\OrderItem.class
+com\pharmacy\commande\repository\OrderRepository.class
